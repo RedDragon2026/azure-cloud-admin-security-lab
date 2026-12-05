@@ -1,0 +1,13 @@
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+.azure/
+scripts/storage-suffix.txt
+infra/*.parameters.json
+infra/*.bicepparam
+infra/main.json
+evidence/raw/
+screenshots/raw/
+*.log
